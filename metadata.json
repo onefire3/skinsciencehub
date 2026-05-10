@@ -1,0 +1,12 @@
+{
+  "name": "SkinScience",
+  "description": "Evidence-based skincare education and research. Discover ingredient facts and build research-informed routines.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI skin analysis",
+    "Ingredient database",
+    "Routine builder"
+  ]
+}
